@@ -14,3 +14,6 @@ Anomaly Recognition: Utilizes regex-based pattern matching to isolate technical 
 Agent-Assist Prototyping: Automatically maps detected issues to "Root-Cause Hypotheses" and "Known-Issue Playbooks".
 
 Evaluation Metrics: Includes a simulated performance audit to calculate Precision, ensuring the reliability of the automated flags.
+
+## Reference:
+Marko M., 2021. Steam Reviews Dataset 2021. https://www.kaggle.com/datasets/najzeko/steam-reviews-2021/data
